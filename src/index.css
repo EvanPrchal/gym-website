@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: HellBone;
+  src: url("/external/fonts/Hellbone-Demo.otf") format("opentype");
+}
+
+@font-face {
+  font-family: YakiGoma;
+  src: url("/external/fonts/gomarice_font_yaki_goma.ttf") format("truetype");
+}
+
+@theme {
+    --color-fired-black: #141301;
+    --color-fired-white: #E5E7E6;
+    --color-fired-silver: #B7B5B3;
+    --color-fired-red: #B10F2E;
+    --color-fired-brown: #5A2A27;
+    --color-fired-orange: #EC4E20;
+
+    --font-accent: "YakiGoma";
+    --font-logotype: "HellBone";
+
+    --text-logotype: 72px; 
+    --text-header: 48px;
+    --text-subheader: 36px;
+    --text-body: 24px;
+}
